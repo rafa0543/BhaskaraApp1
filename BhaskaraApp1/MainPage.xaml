@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BhaskaraApp1.MainPage"
+             Title="Calculadora de Bhaskara">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30"
+            Spacing="20"
+            VerticalOptions="Center"
+            MaximumWidthRequest="500">
+
+            <Image Source="bhaskaraf.png"/>
+
+
+
+
+            <Label Text="Calculadora de Fórmula de Bhaskara"
+                   
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center" />
+
+            <Label Text="Insira os coeficientes numéricos:"
+                   FontSize="16"
+                   HorizontalOptions="Center" />
+
+            <!-- Entradas de Dados (Configuradas para teclado numérico) -->
+            <Entry x:Name="EntryA" Placeholder="A (coeficiente quadrático)" Keyboard="Numeric" />
+            <Entry x:Name="EntryB" Placeholder="B (coeficiente linear)" Keyboard="Numeric" />
+            <Entry x:Name="EntryC" Placeholder="C (constante)" Keyboard="Numeric" />
+
+            <!-- Botão de Ação -->
+            <Button Text="Calcular Raízes"
+                    Clicked="OnCalcularClicked"
+                    BackgroundColor="#005A9C"
+                    TextColor="White"
+                    FontAttributes="Bold"
+                    CornerRadius="8"
+                    HeightRequest="50"/>
+
+            <!-- Área de Saída de Resultados -->
+            <Label x:Name="LabelResultado"
+                   FontSize="18"
+                   TextColor="#333333"
+                   HorizontalOptions="Center"
+                   HorizontalTextAlignment="Center"
+                   IsVisible="False" 
+                   Margin="0, 20, 0, 0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
